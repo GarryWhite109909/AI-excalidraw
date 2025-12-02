@@ -34,6 +34,7 @@ import {
   LassoIcon,
   mermaidLogoIcon,
   MagicIcon,
+  MindmapIcon,
 } from "./icons";
 
 import "./ToolIcon.scss";
@@ -464,6 +465,14 @@ export const MobileToolBar = ({
             data-testid="toolbar-embeddable"
           >
             {t("toolBar.mermaidToExcalidraw")}
+          </DropdownMenu.Item>
+          <DropdownMenu.Item
+            onSelect={() => app.setOpenDialog({ name: "aiMindmap" })}
+            icon={MindmapIcon}
+            data-testid="toolbar-aimindmap"
+          >
+            {t("toolBar.aiMindmap")}
+            <DropdownMenu.Item.Badge>AI</DropdownMenu.Item.Badge>
           </DropdownMenu.Item>
           {app.props.aiEnabled !== false && app.plugins.diagramToCode && (
             <>

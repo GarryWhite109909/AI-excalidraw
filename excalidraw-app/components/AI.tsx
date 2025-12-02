@@ -37,10 +37,9 @@ export const AIComponents = ({
 
           const textFromFrameChildren = getTextFromElements(children);
 
+          const AI_BASE = import.meta.env.VITE_APP_AI_BACKEND || "http://localhost:3015";
           const response = await fetch(
-            `${
-              import.meta.env.VITE_APP_AI_BACKEND
-            }/v1/ai/diagram-to-code/generate`,
+            `${AI_BASE}/v1/ai/diagram-to-code/generate`,
             {
               method: "POST",
               headers: {
@@ -101,10 +100,9 @@ export const AIComponents = ({
       <TTDDialog
         onTextSubmit={async (input) => {
           try {
+            const AI_BASE = import.meta.env.VITE_APP_AI_BACKEND || "http://localhost:3015";
             const response = await fetch(
-              `${
-                import.meta.env.VITE_APP_AI_BACKEND
-              }/v1/ai/text-to-diagram/generate`,
+              `${AI_BASE}/v1/ai/text-to-diagram/generate`,
               {
                 method: "POST",
                 headers: {

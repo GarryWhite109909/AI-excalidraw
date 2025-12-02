@@ -171,7 +171,15 @@
     "linkToElement": "Link to object",
     "wrapSelectionInFrame": "Wrap selection in frame",
     "tab": "Tab",
-    "shapeSwitch": "Switch shape"
+    "shapeSwitch": "Switch shape",
+    "aiMindmap": {
+      "title": "AI Mindmap",
+      "promptPlaceholder": "Enter topic or hierarchical hints…",
+      "generate": "Generate",
+      "cancel": "Cancel",
+      "preview": "Preview",
+      "error": "Generation failed. Please try again"
+    }
   },
   "elementLink": {
     "title": "Link to object",
@@ -313,6 +321,7 @@
     "hand": "Hand (panning tool)",
     "extraTools": "More tools",
     "mermaidToExcalidraw": "Mermaid to Excalidraw",
+    "aiMindmap": "AI Mindmap",
     "convertElementType": "Toggle shape type"
   },
   "element": {

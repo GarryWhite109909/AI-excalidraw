@@ -50,6 +50,8 @@ import { OverwriteConfirmDialog } from "./OverwriteConfirm/OverwriteConfirm";
 import { sidebarRightIcon } from "./icons";
 import { DefaultSidebar } from "./DefaultSidebar";
 import { TTDDialog } from "./TTDDialog/TTDDialog";
+import AIMindmapDialog from "./AIMindmapDialog";
+import LogoZane from "./Brand/LogoZane";
 import { Stats } from "./Stats";
 import ElementLinkDialog from "./ElementLinkDialog";
 import { ErrorDialog } from "./ErrorDialog";
@@ -304,6 +306,9 @@ const LayerUI = ({
             gap={spacing.menuTopGap}
             className={clsx("App-menu_top__left")}
           >
+            <div style={{ display: "flex", alignItems: "center" }}>
+              <LogoZane />
+            </div>
             {renderCanvasActions()}
             <div
               className={clsx("selected-shape-actions-container", {
@@ -489,6 +494,7 @@ const LayerUI = ({
       />
       <DefaultOverwriteConfirmDialog />
       {appState.openDialog?.name === "ttd" && <TTDDialog __fallback />}
+      {appState.openDialog?.name === "aiMindmap" && <AIMindmapDialog />}
       {/* ------------------------------------------------------------------ */}
 
       {appState.isLoading && <LoadingMessage delay={250} />}

@@ -82,6 +82,7 @@ import {
   DotsHorizontalIcon,
   SelectionIcon,
   pencilIcon,
+  MindmapIcon,
 } from "./icons";
 
 import { Island } from "./Island";
@@ -1257,6 +1258,14 @@ export const ShapesSwitcher = ({
             data-testid="toolbar-embeddable"
           >
             {t("toolBar.mermaidToExcalidraw")}
+          </DropdownMenu.Item>
+          <DropdownMenu.Item
+            onSelect={() => app.setOpenDialog({ name: "aiMindmap" })}
+            icon={MindmapIcon}
+            data-testid="toolbar-aimindmap"
+          >
+            {t("toolBar.aiMindmap")}
+            <DropdownMenu.Item.Badge>AI</DropdownMenu.Item.Badge>
           </DropdownMenu.Item>
           {app.props.aiEnabled !== false && app.plugins.diagramToCode && (
             <DropdownMenu.Item

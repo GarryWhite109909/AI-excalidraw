@@ -1866,6 +1866,20 @@ export const mermaidLogoIcon = createIcon(
   />,
 );
 
+export const MindmapIcon = createIcon(
+  <g strokeWidth={1.5}>
+    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+    <circle cx="6" cy="6" r="2" />
+    <circle cx="18" cy="6" r="2" />
+    <circle cx="12" cy="14" r="2" />
+    <path d="M8 6h8" />
+    <path d="M12 8v4" />
+    <path d="M10 14l-4 4" />
+    <path d="M14 14l4 4" />
+  </g>,
+  tablerIconProps,
+);
+
 export const ArrowRightIcon = createIcon(
   <g strokeWidth="1.25">
     <path d="M4.16602 10H15.8327" />

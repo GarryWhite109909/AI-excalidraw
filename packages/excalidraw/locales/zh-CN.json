@@ -171,7 +171,15 @@
     "linkToElement": "链接到对象",
     "wrapSelectionInFrame": "用选中的元素创建画框",
     "tab": "Tab",
-    "shapeSwitch": "切换形状"
+    "shapeSwitch": "切换形状",
+    "aiMindmap": {
+      "title": "AI生成思维导图",
+      "promptPlaceholder": "请输入主题或层级结构提示…",
+      "generate": "生成",
+      "cancel": "取消",
+      "preview": "预览",
+      "error": "生成失败，请稍后重试"
+    }
   },
   "elementLink": {
     "title": "链接到对象",
@@ -313,6 +321,7 @@
     "hand": "抓手（平移工具）",
     "extraTools": "更多工具",
     "mermaidToExcalidraw": "Mermaid 至 Excalidraw",
+    "aiMindmap": "AI生成思维导图",
     "convertElementType": "切换形状种类"
   },
   "element": {

@@ -27,3 +27,7 @@ dev-dist
 html
 meta*.json
 .claude
+# Ignore env files globally, but keep examples
+**/.env
+**/.env.*
+!**/.env.example

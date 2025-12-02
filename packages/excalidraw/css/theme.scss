@@ -226,12 +226,12 @@
 
     --color-icon-white: var(--color-gray-90);
 
-    --color-primary: #a8a5ff;
-    --color-primary-darker: #b2aeff;
-    --color-primary-darkest: #beb9ff;
-    --color-primary-light: #4f4d6f;
-    --color-primary-light-darker: #43415e;
-    --color-primary-hover: #bbb8ff;
+    --color-primary: #00e5ff;
+    --color-primary-darker: #00b9d1;
+    --color-primary-darkest: #0097ad;
+    --color-primary-light: #13323a;
+    --color-primary-light-darker: #0f2a31;
+    --color-primary-hover: #19f0ff;
 
     --color-disabled: var(--color-gray-70);
 
@@ -261,17 +261,25 @@
 
     --color-logo-text: #e2dfff;
 
-    --color-surface-high: #2e2d39;
-    --color-surface-low: hsl(240, 8%, 15%);
-    --color-surface-mid: hsl(240 6% 10%);
-    --color-surface-lowest: hsl(0, 0%, 7%);
-    --color-on-surface: #e3e3e8;
-    --color-brand-hover: #bbb8ff;
+    --color-surface-high: #0e1624;
+    --color-surface-low: #0b0f17;
+    --color-surface-mid: #0a0d14;
+    --color-surface-lowest: #06080d;
+    --color-on-surface: #e6f2ff;
+    --color-brand-hover: #00e5ff;
     --color-on-primary-container: #e0dfff;
     --color-surface-primary-container: #403e6a;
     --color-brand-active: #d0ccff;
-    --color-border-outline: #8e8d9c;
-    --color-border-outline-variant: #46464f;
-    --color-surface-primary-container: #403e6a;
+    --color-border-outline: rgba(0, 229, 255, 0.35);
+    --color-border-outline-variant: #1b2a35;
+    --color-surface-primary-container: #0e1624;
+
+    --cp-bg: #0b0f17;
+    --cp-surface: rgba(16, 20, 28, 0.8);
+    --cp-primary: #00e5ff;
+    --cp-secondary: #ff3fd1;
+    --cp-text: #e6f2ff;
+    --cp-border: rgba(0, 229, 255, 0.35);
+    --cp-glow: rgba(0, 229, 255, 0.6);
   }
 }

@@ -4658,6 +4658,12 @@ class App extends React.Component<AppProps, AppState> {
         return;
       }
 
+      if (event[KEYS.CTRL_OR_CMD] && event.key.toLowerCase() === "m") {
+        this.setState({ openDialog: { name: "aiMindmap" } });
+        event.preventDefault();
+        return;
+      }
+
       if (event[KEYS.CTRL_OR_CMD] && event.key.toLowerCase() === KEYS.V) {
         IS_PLAIN_PASTE = event.shiftKey;
         clearTimeout(IS_PLAIN_PASTE_TIMER);

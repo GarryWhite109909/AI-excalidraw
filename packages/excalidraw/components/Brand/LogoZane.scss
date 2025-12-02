@@ -1,0 +1,21 @@
+.zane-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  color: var(--cp-text, var(--color-logo-text));
+  background: var(--cp-surface, var(--island-bg-color));
+  border: 1px solid var(--cp-border, var(--default-border-color));
+  box-shadow: 0 0 12px var(--cp-glow, rgba(0, 229, 255, 0.6));
+  cursor: pointer;
+}
+.zane-logo__text {
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: var(--cp-primary, var(--color-logo-icon));
+}
+.zane-logo:active {
+  transform: scale(0.98);
+}
